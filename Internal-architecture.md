@@ -1,10 +1,8 @@
 ESS internal architecture
-- Database layer
-  Central Oracle at CERN to bookkeeps all information.
-- ORM(Object-Relational Mapping) layer
-
-   Map database items to python objects.
-
+- **Database layer**
+  * Central Oracle at CERN to bookkeeps all information.
+- **ORM(Object-Relational Mapping) layer**
+   * Map database items to python objects.
 - Core layer
 
    Providing basic access to ORM layer.
