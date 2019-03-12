@@ -7,10 +7,10 @@ ESS deployment architecture
 - ESS is a **fine-grained Content Delivery Network(CDN)**.
   * one Head Service
   * multiple Edge Services.
-- The Head Service
+- The **Head Service**
   * manages bookkeepings
   * brokers between different Edge Services.
-- The Edge Service
+- The **Edge Service**
   * heartbeat to the Head Service
   * preprocess files(pre-caching, splitting, decompossing, combining and son on)
 
